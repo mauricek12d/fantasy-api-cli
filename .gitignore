@@ -1,0 +1,81 @@
+# Node & deps
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Logs & PIDs
+logs
+*.log
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Build outputs & caches
+dist/
+build/
+tmp/
+temp/
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+tsconfig.tsbuildinfo
+
+# Test/coverage
+coverage/
+.nyc_output/
+coverage.lcov
+*.lcov
+
+# Editors/IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# macOS cruft
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+Icon?
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# Package managers (Yarn Berry & pnpm)
+.pnp.*
+.yarn/*
+!.yarn/releases
+!.yarn/plugins
+!.yarn/sdks
+!.yarn/patches
+!.yarn/versions
+.pnpm-store/
+.npm/
+
+# Certificates/keys
+*.pem
+*.key
+*.crt
+*.p12
+*.cer
+
+# Local data
+*.sqlite
+*.sqlite3
+data/*.db
+
+# (Optional) If you don’t want to commit a lockfile, uncomment:
+# package-lock.json
+# yarn.lock
+# pnpm-lock.yaml
